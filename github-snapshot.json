@@ -1,0 +1,277 @@
+{
+  "savedAt": "2026-12-23",
+  "repos": [
+    {
+      "id": "1239559264",
+      "name": "candy-crash",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/candy-crash",
+      "description": "A browser match-three puzzle game with timed and endless modes.",
+      "language": "JavaScript",
+      "homepage": "https://akash00702.github.io/candy-crash/",
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "web",
+      "assisted": false
+    },
+    {
+      "id": "1271427337",
+      "name": "Portfolio_V_2.O",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/Portfolio_V_2.O",
+      "description": "My original personal portfolio, built with HTML, CSS and JavaScript.",
+      "language": "HTML",
+      "homepage": "https://akashchandraghosh.netlify.app",
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "web",
+      "assisted": false
+    },
+    {
+      "id": "1312068974",
+      "name": "Python-Code-Collection",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/Python-Code-Collection",
+      "description": "A Python programming practice collection and NumPy notebook.",
+      "language": "Python",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "other",
+      "assisted": false
+    },
+    {
+      "id": "1496376559",
+      "name": "file-integrity-checker-cli",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/file-integrity-checker-cli",
+      "description": "A Python command-line tool to calculate SHA-256 hashes and verify file integrity.",
+      "language": "Python",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    },
+    {
+      "id": "1499372515",
+      "name": "expense-ledger-cli",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/expense-ledger-cli",
+      "description": "A dependency-free Node.js tool for recording expenses and reviewing monthly spending.",
+      "language": "JavaScript",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    },
+    {
+      "id": "1500493516",
+      "name": "csv-quality-audit",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/csv-quality-audit",
+      "description": "Validate CSV data for missing values, duplicates and malformed rows.",
+      "language": "Python",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    },
+    {
+      "id": "1501646838",
+      "name": "route-log-lens",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/route-log-lens",
+      "description": "A browser tool for triaging local API logs and comparing route latencies.",
+      "language": "JavaScript",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    },
+    {
+      "id": "1502859106",
+      "name": "dependency-wave-planner",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/dependency-wave-planner",
+      "description": "Plan dependent tasks, identify cycles and estimate duration.",
+      "language": "JavaScript",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    },
+    {
+      "id": "1502859163",
+      "name": "json-contract-diff",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/json-contract-diff",
+      "description": "Compare saved JSON response structures to identify changes in fields and types.",
+      "language": "Python",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    },
+    {
+      "id": "1504028099",
+      "name": "event-timeline-merge",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/event-timeline-merge",
+      "description": "Merge event exports into a chronological UTC timeline.",
+      "language": "Python",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    },
+    {
+      "id": "1504028166",
+      "name": "contrast-pair-audit",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/contrast-pair-audit",
+      "description": "Check text and background color pairs against WCAG contrast ratios.",
+      "language": "TypeScript",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    },
+    {
+      "id": "1505151828",
+      "name": "grid-breakpoint-lab",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/grid-breakpoint-lab",
+      "description": "Explore responsive CSS grid sizing, breakpoints and copyable CSS.",
+      "language": "HTML",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "web",
+      "assisted": true
+    },
+    {
+      "id": "1505151893",
+      "name": "focus-window-finder",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/focus-window-finder",
+      "description": "Find open time blocks in a workday around busy intervals.",
+      "language": "Python",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    },
+    {
+      "id": "1506611648",
+      "name": "shortcut-conflict-map",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/shortcut-conflict-map",
+      "description": "A browser utility for identifying conflicting keyboard shortcuts.",
+      "language": "JavaScript",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    },
+    {
+      "id": "1506611738",
+      "name": "static-link-audit",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/static-link-audit",
+      "description": "Check HTML pages for missing local links and anchors.",
+      "language": "Python",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    },
+    {
+      "id": "1508088312",
+      "name": "form-error-lab",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/form-error-lab",
+      "description": "A workshop registration demo exploring accessible form error recovery.",
+      "language": "JavaScript",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "web",
+      "assisted": true
+    },
+    {
+      "id": "1508088366",
+      "name": "inventory-reconcile-cli",
+      "owner": {
+        "login": "akash00702"
+      },
+      "html_url": "https://github.com/akash00702/inventory-reconcile-cli",
+      "description": "Compare inventory counts and report missing, unexpected or mismatched SKUs.",
+      "language": "Python",
+      "homepage": null,
+      "private": false,
+      "visibility": "public",
+      "archived": false,
+      "kind": "tools",
+      "assisted": true
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+/* Live repository explorer — using the existing portfolio palette and card grid. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.featured-links{margin-top:16px}
+.github-heading{align-items:center;margin-bottom:14px}
+.github-heading h3{margin-bottom:5px}
+.github-status{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;line-height:1.5}
+.github-status::before{content:"";display:block;width:8px;height:8px;background:var(--orange);border-radius:50%;flex-shrink:0}
+.github-status[data-state=live]::before{background:var(--green)}
+.github-status[data-state=loading]::before{background:var(--cyan);animation:status-pulse 2s ease-out infinite}
+.refresh-repos{gap:8px;padding:9px 14px;font-size:14px;background:var(--panel)}
+.refresh-icon{font-size:20px;line-height:1}
+.refresh-repos[aria-busy=true] .refresh-icon{animation:portrait-ring-spin 1s linear infinite}
+.refresh-repos:disabled{opacity:.7;cursor:wait;transform:none}
+.github-controls{display:grid;grid-template-columns:minmax(150px,1fr) minmax(135px,190px) minmax(145px,190px);gap:10px;align-items:center}
+.github-controls input,.github-controls select{min-width:0;width:100%;font:inherit;font-size:14px;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;line-height:1.5;min-height:45px}
+.github-controls input::placeholder{color:var(--muted)}
+.github-controls input:focus,.github-controls select:focus{outline:2px solid var(--accent);outline-offset:2px}
+.repo-select{position:relative;display:block}
+.repo-select select{appearance:none;padding-right:35px;cursor:pointer}
+.repo-select::after{content:"";position:absolute;right:15px;top:calc(50% - 5px);width:8px;height:8px;transform:rotate(45deg);border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);pointer-events:none}
+.github-results{font-size:13px;min-height:24px;margin:9px 0 10px}
+.repo-card .project-art{height:126px}
+.repo-card .project-body{min-height:228px}
+.repo-card .project-body h3{font-size:21px;overflow-wrap:anywhere;word-break:normal;line-height:1.23}
+.repo-card .project-body p.repo-desc{font-size:14px;line-height:1.5;overflow-wrap:anywhere;margin-bottom:15px}
+.repo-card .project-body .eyebrow{font-size:11px;letter-spacing:.06em;flex-wrap:wrap}
+.repo-card .repo-meta{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:7px 12px;border-top:1px solid var(--line);padding:12px 0;font-size:13px;color:var(--muted)}
+.repo-card .repo-meta span{display:flex;align-items:center;gap:4px}
+.repo-card .repo-date{font-size:12px;color:var(--muted);margin-bottom:14px}
+.repo-card .link-row{margin-top:auto}
+.repo-card .text-link{margin-top:0}
+.repo-code-art{background:radial-gradient(ellipse at 15% 0%,#6744ab,transparent 66%),radial-gradient(ellipse at 98% 100%,#286988,transparent 80%),#1a2445}
+.repo-code-art[data-group=python]{background:linear-gradient(135deg,#205781,#3b5564 50%,#79663c)}
+.repo-code-art[data-group=javascript]{background:linear-gradient(135deg,#674d3f,#4c376a)}
+.repo-code-art[data-group=typescript]{background:linear-gradient(130deg,#1b5895,#37366e)}
+.repo-code-art[data-group=web]{background:linear-gradient(135deg,#723c6d,#3f357b)}
+.repo-code-art[data-group=other]{background:linear-gradient(135deg,#484178,#25485e)}
+.repo-code-symbol{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:34px;letter-spacing:-.06em;line-height:1;background:#141b35b8;border:1px solid #a9b8f076;box-shadow:0 8px 25px #0d102545;border-radius:16px;padding:19px 25px;color:#f4edff}
+.repo-code-art .repo-language-label{position:absolute;bottom:9px;right:13px;font-size:11px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:#f4edff}
+.github-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:24px}
+.github-actions .all-work{margin:0}
+.github-actions button[hidden],.repo-empty[hidden]{display:none}
+.repo-empty{padding:22px 0;font-size:15px}
+@media(max-width:580px){.github-heading{flex-direction:row;align-items:center;gap:12px}.github-heading h3{font-size:20px}.refresh-repos{font-size:12px;padding:8px 10px;white-space:nowrap}.github-controls{grid-template-columns:1fr 1fr}.repo-search{grid-column:1/-1}.github-controls input,.github-controls select{font-size:13px;padding:11px 10px}.github-controls select{padding-right:28px}.repo-select::after{right:11px}.repo-card .project-body{min-height:0}.github-actions .button{font-size:13px;padding:11px 14px}.github-status{font-size:12px}}
